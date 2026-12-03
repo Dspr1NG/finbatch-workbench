@@ -1,0 +1,35 @@
+.run-history { min-width: 0; font-variant-numeric: tabular-nums; }
+.history-detail-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 10px; margin-bottom: 12px; color: #5c6c62; font-size: 12px; font-variant-numeric: tabular-nums; }
+.run-history ul { display: grid; gap: 6px; padding: 0; margin: 0; list-style: none; }
+.history-row {
+  display: block; width: 100%; padding: 9px 11px;
+  border: 1px solid #d3dcd6; border-radius: 6px;
+  background: #fff; color: #21392b; text-align: left; font: inherit;
+}
+.history-row:hover, .history-row[aria-current="true"] { background: #f2f7f3; border-color: #91b09c; }
+.history-row:focus-visible, .history-more:focus-visible, .history-error button:focus-visible {
+  outline: 2px solid #188055; outline-offset: 1px;
+}
+.history-row-top, .history-row-result, .history-row-meta {
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px 9px;
+}
+.history-row-top { justify-content: space-between; }
+.history-row-top time { color: #263e30; font-size: 13px; font-weight: 650; }
+.history-status { font-size: 12px; font-weight: 650; }
+.history-status::before {
+  display: inline-block; width: 6px; height: 6px; margin-right: 4px;
+  border-radius: 50%; background: currentColor; content: ''; vertical-align: 1px;
+}
+.history-row-result { margin-top: 4px; font-size: 13px; line-height: 1.45; }
+.history-row-result strong { font-weight: 600; }
+.history-row-meta { align-items: center; margin-top: 3px; color: #5c6c62; font-size: 12px; }
+.history-row-meta svg { margin-left: auto; fill: none; stroke: #627b6b; stroke-width: 1.5; }
+.history-more, .history-error button {
+  padding: 6px 12px; border: 1px solid #c7d2ca; border-radius: 5px;
+  background: #f6f9f6; color: #2d4b37; font: inherit; font-size: 13px; font-weight: 600;
+}
+.history-more { width: 100%; margin-top: 9px; }
+.history-more:disabled { color: #687a6d; }
+.history-note, .history-error { padding: 12px 10px; border-radius: 5px; color: #506257; background: #f4f7f5; font-size: 13px; }
+.history-error { margin-top: 8px; color: #8c302b; background: #fff4f1; }
+.history-error p { margin: 0 0 7px; overflow-wrap: anywhere; }

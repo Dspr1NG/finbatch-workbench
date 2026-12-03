@@ -1,0 +1,55 @@
+# Dependency trees and generated builds
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.egg-info/
+*.tsbuildinfo
+
+# Test, tool and interpreter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.vite/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+playwright-report/
+test-results/
+
+# Local state and credentials
+.env
+.env.*
+*.local
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.lock
+*.pid
+*.log
+/backend/data/
+
+# Generated evidence and archives
+/backend/evidence/
+/frontend/screenshots/
+/frontend/evidence/*
+!/frontend/evidence/submission/
+/frontend/evidence/submission/*
+!/frontend/evidence/submission/01-parallel.png
+!/frontend/evidence/submission/02-risk-result.png
+!/frontend/evidence/submission/03-t2-failure.png
+*.zip
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

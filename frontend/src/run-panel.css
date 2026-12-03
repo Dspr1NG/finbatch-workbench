@@ -1,0 +1,61 @@
+.live-console {
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.live-console .run-reference {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 8px;
+  margin-top: 12px;
+  font-size: 11px;
+}
+.live-console .run-reference code { font-size: 11px; }
+.live-console .live-totals { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 7px; }
+.live-console .live-totals > div { display: block; padding: 0; }
+.live-console .live-totals dt { font-size: 12px; }
+.live-console .live-totals dd { font-size: 22px; line-height: 1.25; color: #233e2f; font-weight: 650; }
+.live-totals small { font-size: 15px; color: #64766b; }
+.live-progress { display: flex; gap: 3px; height: 6px; margin: 5px 0 12px; }
+.live-progress > span { flex: 1; border-radius: 2px; background: #dce2df; }
+.live-progress > [data-status="RUNNING"] { background: #70a6c8; }
+.live-progress > [data-status="SUCCESS"] { background: #287548; }
+.live-progress > [data-status="FAILED"] { background: #af3c32; }
+.live-progress > [data-status="SKIPPED"] { background: repeating-linear-gradient(135deg, #f0b6ae 0 3px, #fcdfda 3px 5px); }
+.live-console .live-active h3 { margin: 0 0 4px; }
+.live-active ul { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.live-active li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 8px;
+  border-left: 3px solid #70a6c8;
+  border-radius: 3px;
+  background: #f1f7fb;
+}
+.live-active li > b { color: #285775; font-weight: 700; }
+.live-active li > span { overflow-wrap: anywhere; }
+.live-active small { color: #355770; font-size: 12px; white-space: nowrap; }
+.live-active > p { margin: 0; color: #5e6b63; font-size: 12px; }
+.live-console .failure-message { margin: 6px 0; }
+.live-scan { margin-top: 12px; border-top: 1px solid #dbe2dc; padding-top: 9px; }
+.live-console .live-scan-title { display: flex; align-items: center; gap: 7px; margin: 0 0 6px; }
+.live-scan-title b { color: #356349; font-size: 12px; font-weight: 700; }
+.live-scan-state { padding: 7px 10px; border-radius: 4px; background: #f2f5f3; color: #526158; }
+.live-scan-state strong { font-size: 13px; }
+.live-scan-state p { margin: 2px 0 0; font-size: 12px; }
+.live-scan[data-scan-stage="running"] .live-scan-state { color: #265977; background: #edf5fa; }
+.live-scan:is([data-scan-stage="skipped"], [data-scan-stage="failed"]) .live-scan-state { color: #94362e; background: #fff2ef; }
+.live-console .risk-summary { margin: 0; padding: 9px 11px; }
+.live-console .risk-summary h3 { margin: 0 0 4px; color: #165c36; font-size: 15px; }
+.live-console .risk-summary dd { font-weight: 650; color: #183e29; text-align: right; overflow-wrap: anywhere; }
+.live-console [data-risk-metric="flagged_count"] { font-size: 23px; }
+.live-console .risk-summary dl > div { align-items: baseline; }
+.live-console .risk-summary dt { flex-shrink: 0; }
+.live-console .risk-summary [data-risk-metric="total_scanned"],
+.live-console .risk-summary [data-risk-metric="flagged_total_amount_cents"] {
+  font-size: clamp(16px, 1.3vw, 21px); line-height: 1.35;
+}
+.live-console .rule-counts { margin: 0; }
+.live-console .execution-list { list-style: none; padding: 0; margin: 4px 0 0; }
